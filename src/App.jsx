@@ -1,33 +1,23 @@
 import React from 'react';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import MainLayout from './layout/MainLayout';
+import HomePage from './pages/HomePage';
 import './App.css';
-import Header from './components/Header';
-import Hero from './components/Hero';
-import Services from './components/Services';
-import Features from './components/Features';
-import Testimonials from './components/Testimonials';
-import Gallery from './components/Gallery';
-import Footer from './components/Footer';
+
 
 const App = () => {
   return (
-    <>
-    <Header />
-
-    <Hero></Hero>
-
-    <Services />
-    
-    <Features></Features>
-    
-    <Testimonials />
-    
-    <Gallery></Gallery>
-
-    <Footer />
-
-    
-    </>
+    <Router>
+    <Routes>
+      <Route path="/sunny" element={<MainLayout />}>
+        <Route index element={<HomePage />} />
+      </Route>
+      <Route path="/" element={<MainLayout />}>  
+        <Route index element={<HomePage />} />
+      </Route>
+    </Routes>
+  </Router>
   )
-}
+};
 
 export default App;

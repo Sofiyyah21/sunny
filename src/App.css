@@ -302,12 +302,23 @@ header {
   background-repeat: no-repeat;
 }
 
+/* Correct paths */
 .graphic-design {
-  background-image: url('/src/assets/Images/Desktop/image-graphic-design.jpg');
+  background-image: url('./assets/images/desktop/image-graphic-design.jpg');
 }
 
 .photography {
-  background-image: url('/src/assets/Images/Desktop/image-photography.jpg');
+  background-image: url('./assets/images/desktop/image-photography.jpg');
+}
+
+@media (max-width: 768px) {
+  .graphic-design {
+      background-image: url('./assets/images/mobile/image-graphic-design.jpg');
+  }
+
+  .photography {
+      background-image: url('./assets/images/mobile/image-photography.jpg');
+  }
 }
 
 .feature-content {

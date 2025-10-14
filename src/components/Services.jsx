@@ -1,12 +1,8 @@
 import React from 'react';
-
-//transform
-import transformmobile from "../assets/Images/Mobile/image-transform.jpg";
-import transformdesktop  from "../assets/Images/Desktop/image-transform.jpg";
-
-//stand-out
-import standoutmobile from "../assets/Images/Mobile/image-stand-out.jpg";
-import standoutdesktop from "../assets/Images/Desktop/image-stand-out.jpg";
+import transformmobile from "../assets/images/mobile/image-transform.jpg";
+import transformdesktop  from "../assets/images/desktop/image-transform.jpg";
+import standoutmobile from "../assets/images/mobile/image-stand-out.jpg";
+import standoutdesktop from "../assets/images/desktop/image-stand-out.jpg";
 const Services = () => {
   return (
     <>

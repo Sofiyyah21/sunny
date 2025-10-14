@@ -1,7 +1,7 @@
 import React from 'react';
-import emily from "../assets/Images/testimonials/image-emily.jpg";
-import thomas from "../assets/Images/testimonials/image-thomas.jpg";
-import jennie from "../assets/Images/testimonials/image-jennie.jpg";
+import emily from "../assets/images/testimonials/image-emily.jpg";
+import thomas from "../assets/images/testimonials/image-thomas.jpg";
+import jennie from "../assets/images/testimonials/image-jennie.jpg";
 
 const Testimonials = () => {
   return (
